@@ -1,0 +1,29 @@
+{
+  "dns": {
+    "servers": [
+      {
+        "tag": "google-dns",
+        "address": "8.8.8.8"
+      },
+      {
+        "tag": "google-dns-2",
+        "address": "8.8.4.4"
+      }
+    ],
+    "final": "google-dns"
+  },
+  "outbounds": [
+    {
+      "type": "wireguard",
+      "tag": "Play2Go-WG",
+      "server": "83.143.112.94",
+      "server_port": 51820,
+      "local_address": ["10.7.0.2/24"],
+      "private_key": "QPV2If+ADjF9QIsuW99u1mEVow9t3NLTyZyYcsJBpHU=",
+      "peer_public_key": "lydGZ/rnjuN4p42xNcbRkhbhiWLTGGrVp4KpG5OakH4=",
+      "pre_shared_key": "trjLqXQq/3ECwnrMjUM+cRy/ex7TrtATzLaAssIl+60=",
+      "reserved": [0, 0, 0],
+      "mtu": 1280
+    }
+  ]
+}
